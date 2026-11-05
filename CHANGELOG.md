@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- Fixed the API Key instructions not being translatable.
+
 ## 4.0.2 - 2026-10-15
 
 ### Changed
