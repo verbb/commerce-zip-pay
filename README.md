@@ -14,13 +14,16 @@ Configure the gateway in Craft Commerce and make it available to eligible carts 
 - Manage account credentials and environment through Commerce.
 
 ## Documentation
+
 Visit the [Zip Pay Plugin page](https://verbb.io/craft-plugins/zip-pay) for all documentation, guides, pricing and developer resources.
 
 ## Support
-Get in touch with us via the [Zip Pay Support page](https://verbb.io/craft-plugins/zip-pay/support) or by [creating a Github issue](https://github.com/verbb/commerce-zip-pay/issues)
+
+Get in touch with us via the [Zip Pay Support page](https://verbb.io/craft-plugins/zip-pay/support) or by [creating a GitHub issue](https://github.com/verbb/commerce-zip-pay/issues).
 
 ## Sponsor
-Zip Pay is licensed under the MIT license, meaning it will always be free and open source - we love free stuff! If you'd like to show your support to the plugin regardless, [Sponsor](https://github.com/sponsors/verbb) development.
+
+Zip Pay is licensed under the MIT license, so it will always be free and open source. If you'd like to support it anyway, you can [sponsor its development](https://github.com/sponsors/verbb).
 
 <h2></h2>
 
