@@ -45,5 +45,8 @@
         "handle": "commerce-zip-pay",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/commerce-zip-pay/craft-5/CHANGELOG.md",
         "class": "verbb\\zippay\\ZipPay"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
