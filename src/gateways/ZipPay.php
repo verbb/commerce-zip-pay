@@ -12,7 +12,6 @@ use craft\helpers\UrlHelper;
 use craft\commerce\Plugin as Commerce;
 use craft\commerce\base\RequestResponseInterface;
 use craft\commerce\elements\Order;
-use craft\commerce\models\payments\BasePaymentForm;
 use craft\commerce\models\Transaction;
 use craft\commerce\omnipay\base\OffsiteGateway;
 
@@ -20,7 +19,6 @@ use craft\web\Response;
 use craft\web\View;
 
 use Omnipay\ZipPay\RestGateway;
-use Omnipay\Common\CreditCard;
 use Omnipay\Common\Message\RequestInterface;
 use Omnipay\Common\AbstractGateway;
 
@@ -63,35 +61,6 @@ class ZipPay extends OffsiteGateway
         }
 
         return parent::completeAuthorize($transaction);
-    }
-
-    public function createCard(BasePaymentForm $paymentForm, Order $order = null): CreditCard
-    {
-        $card = parent::createCard($paymentForm, $order);
-
-        // Commerce doesn't seem to handle state very well, just resolving to the stateId. Why not try and
-        // set it to the `stateValue` if a valid state object can't be found?
-        $state = $card->getBillingState();
-
-        if (!$state) {
-            if ($billingAddress = $order->getBillingAddress()) {
-                $state = $billingAddress->getStateValue();
-
-                $card->setBillingState($state);
-            }
-        }
-
-        $state = $card->getShippingState();
-
-        if (!$state) {
-            if ($shippingAddress = $order->getShippingAddress()) {
-                $state = $shippingAddress->getStateValue();
-
-                $card->setShippingState($state);
-            }
-        }
-
-        return $card;
     }
 
 

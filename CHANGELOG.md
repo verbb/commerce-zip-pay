@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- Fixed an error at checkout when the billing or shipping address has no state.
+
 ## 4.0.3 - 2026-11-05
 
 ### Fixed
