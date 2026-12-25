@@ -3,6 +3,9 @@
 ## Unreleased
 
 ### Fixed
+- Fixed checkout failing when the gateway's payment type is set to Purchase. Successful payments are now recorded as purchases and mark the order as paid.
+- Fixed capturing a payment always failing for gateways set to Authorize Only. Zip has already taken the payment for these orders, so capturing records it and marks the order as paid without charging the customer again.
+- Fixed refunds always failing.
 - Fixed an error at checkout when the billing or shipping address has no state.
 
 ## 4.0.3 - 2026-11-05
