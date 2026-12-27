@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.0.4 - 2026-12-28
 
 ### Fixed
 - Fixed checkout failing when the gateway's payment type is set to Purchase. Successful payments are now recorded as purchases and mark the order as paid.
